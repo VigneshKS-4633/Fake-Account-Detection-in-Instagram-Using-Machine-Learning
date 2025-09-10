@@ -1,0 +1,2 @@
+# Fake-Account-Detection-in-Instagram-Using-Machine-Learning
+Full-stack Flask app that detects fake Instagram accounts using ML. Analyze profiles via URL, manual form, or CSV batch. Supports public/private accounts. Models (Random Forest, SVM, XGBoost, LightGBM) provide predictions, confidence, and feature insights with an analytics dashboard. Docker-ready, APIs and sample data generator included.
