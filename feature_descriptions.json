@@ -1,0 +1,103 @@
+{
+  "profile_pic": {
+    "description": "Whether the account has a profile picture",
+    "type": "binary",
+    "values": {
+      "0": "No profile picture (default)",
+      "1": "Has profile picture"
+    }
+  },
+  "username_length": {
+    "description": "Number of characters in the username",
+    "type": "numeric",
+    "range": "3-30 characters"
+  },
+  "fullname_words": {
+    "description": "Number of words in the full name/display name",
+    "type": "numeric",
+    "range": "0-8 words"
+  },
+  "bio_length": {
+    "description": "Number of characters in the bio/description",
+    "type": "numeric",
+    "range": "0-150 characters"
+  },
+  "external_url": {
+    "description": "Whether the bio contains an external URL",
+    "type": "binary",
+    "values": {
+      "0": "No external URL",
+      "1": "Has external URL"
+    }
+  },
+  "private": {
+    "description": "Whether the account is set to private",
+    "type": "binary",
+    "values": {
+      "0": "Public account",
+      "1": "Private account"
+    }
+  },
+  "verified": {
+    "description": "Whether the account has a verification badge",
+    "type": "binary",
+    "values": {
+      "0": "Not verified",
+      "1": "Verified"
+    }
+  },
+  "business": {
+    "description": "Whether the account is a business account",
+    "type": "binary",
+    "values": {
+      "0": "Personal account",
+      "1": "Business account"
+    }
+  },
+  "posts": {
+    "description": "Total number of posts on the account",
+    "type": "numeric",
+    "range": "0-5000+ posts"
+  },
+  "followers": {
+    "description": "Number of followers",
+    "type": "numeric",
+    "range": "0-100000+ followers"
+  },
+  "following": {
+    "description": "Number of accounts being followed",
+    "type": "numeric",
+    "range": "0-7500+ following"
+  },
+  "last_post_recent": {
+    "description": "Whether the account posted in the last 7 days (Public accounts only)",
+    "type": "binary",
+    "values": {
+      "0": "No recent posts",
+      "1": "Posted recently"
+    }
+  },
+  "posts_single_day_pct": {
+    "description": "Percentage of total posts made in a single day (Public accounts only)",
+    "type": "numeric",
+    "range": "0.0-1.0 (0-100%)"
+  },
+  "activity_index": {
+    "description": "Overall activity score based on posting frequency and engagement (Public accounts only)",
+    "type": "numeric",
+    "range": "0.0-1.0 (low to high activity)"
+  },
+  "avg_likes": {
+    "description": "Average number of likes per post (Public accounts only)",
+    "type": "numeric",
+    "range": "0-10000+ likes"
+  },
+  "fake": {
+    "description": "Target variable indicating if the account is fake",
+    "type": "binary",
+    "values": {
+      "0": "Real account",
+      "1": "Fake account"
+    }
+  }
+}
